@@ -1,0 +1,10 @@
+{
+    "display_name": "Narration & Dialogue Formatter",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "author": "Rine",
+    "version": "1.0.0",
+    "homePage": ""
+}
